@@ -1,0 +1,40 @@
+# =====================================================================
+# WorkBuddy 记忆仓库 .gitignore
+# 策略：顶层一律忽略，只白名单放行「属于我这个人」的记忆类内容
+# 好处：不会误把 database / 缓存 / 插件 / 会话原文塞进仓库
+# =====================================================================
+/*
+
+# --- 仓库自身 ---
+!/.gitignore
+!/.gitattributes
+!/memory-sync.ps1
+!/README-memory.md
+
+# --- 身份与长期记忆（AI 每次会话自动读取的那一层）---
+!/MEMORY.md
+!/SOUL.md
+!/IDENTITY.md
+!/USER.md
+!/BOOTSTRAP.md
+
+# --- 云端画像缓存（服务端下发，本地仅缓存）---
+!/memory/
+
+# --- 个人技能（体积小，属于「我」的一部分）---
+!/skills/
+
+# --- 各工作区 .workbuddy/memory 的收集副本（脚本生成）---
+!/workspaces/
+
+# --- 兜底保险：任何位置都不入库 ---
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+device-id
+device-id.machine
+*.tmp
