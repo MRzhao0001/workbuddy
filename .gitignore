@@ -11,12 +11,22 @@
 !/memory-sync.ps1
 !/README-memory.md
 
-# --- 身份与长期记忆（AI 每次会话自动读取的那一层）---
+# --- 个人身份与长期记忆（AI 每次会话自动读取的那一层）---
 !/MEMORY.md
 !/SOUL.md
 !/IDENTITY.md
 !/USER.md
 !/BOOTSTRAP.md
+
+# --- 用户级目录：真正的 MEMORY.md 在这里 ---
+!/user-*-personal/
+# 该目录下与根目录重复的身份文件、以及状态 json 不入库
+user-*-personal/BOOTSTRAP.md
+user-*-personal/IDENTITY.md
+user-*-personal/SOUL.md
+user-*-personal/USER.md
+user-*-personal/*.json
+
 
 # --- 云端画像缓存（服务端下发，本地仅缓存）---
 !/memory/
