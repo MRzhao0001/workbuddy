@@ -6,7 +6,8 @@
 
 | 路径 | 内容 | 来源 |
 |---|---|---|
-| `MEMORY.md` | 用户级长期记忆（手动写入的强制规则/偏好） | 由我维护 |
+| `user-<id>-personal\MEMORY.md` | **用户级长期记忆（真正被读取的那份）** | 由我维护／蒸馏 |
+| `MEMORY.md`（根目录） | 同名副本，若存在则保留 | 可选 |
 | `SOUL.md` / `IDENTITY.md` / `USER.md` / `BOOTSTRAP.md` | 人格与身份设定 | WorkBuddy 生成 |
 | `memory/` | 云端画像的本地缓存（服务端下发，只作快照留痕） | 服务端 |
 | `skills/` | 已安装的个人技能（体积小） | 我安装的 |
@@ -58,6 +59,7 @@ schtasks /Create /TN "WorkBuddy-Memory-Sync" /SC DAILY /ST 23:30 /TR "powershell
 
 ## 五、注意
 
-- `memory/*_memory.md` 是**服务端下发的缓存**，每次同步可能被覆盖。把它当"快照"看，不要在这里手改；真正要手写的长期规则放 `MEMORY.md`。
+- **`MEMORY.md` 是"结论"，日志是"流水账"。** 2026-11-04 已把 12 篇日志蒸馏成 `user-<id>-personal\MEMORY.md`（约 1.8K 字）。此后每积累若干篇日志，应回补一次——迁移时这份文件才是真正"必带"的东西，Git 只是兜底。
+- `memory\*_memory.md` 是**服务端下发的缓存**，每次同步可能被覆盖。把它当"快照"看，不要在这里手改；真正要手写的长期规则放 `MEMORY.md`。
 - 仓库含个人偏好与工作内容，**远端务必用私有仓库**。
 - 若某天 git 提示 `.git/index.lock`，说明 WorkBuddy 正在写文件，等几秒重试即可。
