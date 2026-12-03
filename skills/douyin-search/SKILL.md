@@ -1,12 +1,12 @@
 ---
 name: douyin-search
-description: 抖音作品查询工具。根据关键词搜索抖音热门爆款作品，支持按日期范围筛选，结果以结构化表格展示。当用户查找抖音热门内容、搜索抖音爆款视频、查询抖音作品数据时使用。触发词：抖音作品查询、抖音爆款、抖音热门、抖音热榜、抖音搜索、爆款视频、热门视频。
+description: 抖音作品查询工具。根据关键词搜索抖音热门爆款作品，支持按日期范围筛选，结果以结构化表格展示。当用户查找抖音热门内容、搜索抖音爆款视频、搜索抖音作品数据时使用。触发词：抖音作品查询、抖音爆款、抖音热门、抖音热榜、抖音搜索、爆款视频、热门视频。
 display_name: 抖音作品查询
 display_name_en: Douyin Video Search
 description_zh: 根据关键词搜索抖音热门爆款作品，支持日期筛选，结构化展示互动数据
 description_en: Search trending Douyin videos by keywords with date filtering and engagement metrics
 category: search
-version: 1.0.0
+version: 1.0.1
 author: 红狐数据
 ---
 # 抖音作品查询
