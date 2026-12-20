@@ -24,7 +24,8 @@ KEEP_LOCAL = {"README-memory.md", ".gitignore", "github-sync.py"}
 
 
 def run(cmd, cwd=None, check=True):
-    return subprocess.run(cmd, cwd=cwd, check=check, capture_output=True, text=True)
+    return subprocess.run(cmd, cwd=cwd, check=check, capture_output=True,
+                          text=True, encoding="utf-8", errors="replace")
 
 
 def git(args, cwd):
