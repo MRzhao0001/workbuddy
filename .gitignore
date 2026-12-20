@@ -10,6 +10,7 @@
 !/.gitattributes
 !/memory-sync.ps1
 !/README-memory.md
+!/github-sync.py
 
 # --- 个人身份与长期记忆（AI 每次会话自动读取的那一层）---
 !/MEMORY.md
