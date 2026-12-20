@@ -9,11 +9,15 @@
 | `user-<id>-personal\MEMORY.md` | **用户级长期记忆（真正被读取的那份）** | 由我维护／蒸馏 |
 | `MEMORY.md`（根目录） | 同名副本，若存在则保留 | 可选 |
 | `SOUL.md` / `IDENTITY.md` / `USER.md` / `BOOTSTRAP.md` | 人格与身份设定 | WorkBuddy 生成 |
-| `memory/` | 云端画像的本地缓存（服务端下发，只作快照留痕） | 服务端 |
 | `skills/` | 已安装的个人技能（体积小） | 我安装的 |
 | `workspaces/<工作区名>/` | 各工作区 `.workbuddy/memory/` 的镜像副本 | `memory-sync.ps1` 收集 |
 
 **不跟踪**（`.gitignore` 顶层全忽略 + 白名单）：`workbuddy.db`、`projects/*.jsonl`（会话原文，含隐私且体积大）、`plugins/`、`cache/`、`binaries/`、`device-id` 等。
+
+> 本仓库是面向 GitHub 的**脱敏副本**。为符合「不经互联网传播集团警示教育材料」的合规红线，
+> 已用 `git filter-repo` 从全部历史中移除 `memory/` 云端画像缓存，并对单位名称、支部名称、
+> 支委姓名、内部文件号与台账名做了泛化替换（`memory-repo-github.replacements.txt` 为词表）。
+> 完整未脱敏版本保留在本机 `~\.workbuddy`，不推送。
 
 ## 二、日常用法
 

@@ -28,8 +28,8 @@ user-*-personal/USER.md
 user-*-personal/*.json
 
 
-# --- 云端画像缓存（服务端下发，本地仅缓存）---
-!/memory/
+# --- 云端画像缓存：含单位/姓名等可识别信息，不入库 ---
+memory/
 
 # --- 个人技能（体积小，属于「我」的一部分）---
 !/skills/
