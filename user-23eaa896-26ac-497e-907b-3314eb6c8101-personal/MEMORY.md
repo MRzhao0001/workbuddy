@@ -35,6 +35,9 @@
 - 默认 python env **无 openpyxl**；轻量核对 xlsx 用 stdlib `zipfile` + 正则数 `<row`／`<c r="X\d+"`。
 - TTS：edge-tts，`zh-CN-YunxiNeural`。
 - Cardputer-Adv：UiFlow2 无线下发大文件必失败 → 拆「4.8KB boot `main.py` + SD 卡 `app.py`」；SD 不能当启动盘；开机瞬间按住键码 `0x60` 强制进菜单。
+- Hugging Face 下载：`huggingface.co` 直连常被代理 502 拒绝 → 走 `hf-mirror.com`（`HF_ENDPOINT` 同）；元数据用 `/api/models/<repo>?blobs=true` 取精确 size + LFS SHA-256（`/tree/main` 易被共享限流）；大文件遇「长连接／并发／大分片触发降速」时，用 `curl -C -` 断点续传循环（每轮 60s 新连接 + 定时刷新 CDN 预签名 URL）最稳，固定分片会浪费已传字节；FAT32 U 盘单文件上限 4 GiB，且勿格式化设备用盘。
+
+- 本机 WorkBuddy 双版共存（2026-12-20）：国内版 `Programs\WorkBuddy`（数据 `.workbuddy`）、国际版 `Programs\WorkBuddyAI`（数据 `.workbuddy-ai`），独立卸载项/互斥锁/快捷方式，两版可同时运行；官方国际版直链 `download.codebuddy.ai/workbuddy/saas/win32-x64-user/`，NSIS 装 `/S` 即可，自定义 `/D=` 无效。判渠道看 `product.json` 的 `applicationName`（`workbuddy` / `workbuddy-ai`）。**合规：国际版数据存境外、账号积分与国内版不互通，党建及涉密材料只走国内版。**
 
 ## 5. 已完成书目（勿重复 OCR）
 控制论与科学方法论／高绩效教练／系统之美／中国古典武学秘籍录·上卷／我们如何思维／中国古代房中养生秘笈／涛动周期论（无原件，据公开版整理）。
